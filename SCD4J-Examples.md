@@ -1,3 +1,0 @@
-# FirstSteps
-
-# UsingMustacheTemplateEngine
