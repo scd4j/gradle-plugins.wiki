@@ -5,7 +5,8 @@ In short, SCD4J is an automation platform for configuring and installing your We
 Advantages of using SCD4J
 
 * Very specific purpose
-    * In opposite to Puppet and Chef, SCD4J was designed with a very specific purpose: small and medium enterprises which opt to use Java technologies.
+    * In opposite to Puppet and Chef, SCD4J was designed with a very specific purpose: **small and medium enterprises** which opt to use **Java technologies**. 
+    * Note: even though any company can use this automation tool, it was born to make the life of Java developers simpler and easier. 
 * Very tiny learning curve for Java and Groovy Developers
     * SCD4J : uses groovy (don't know groovy, use Java)
     * Puppet: uses a very specific DSL or, since version 2.6, ruby
