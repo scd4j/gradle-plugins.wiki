@@ -18,7 +18,7 @@ Advantages of using SCD4J
     * For binary repositories: Maven, Ivy, url and local files
 * Use your tools that you already known and love
     * Use your Artifactory or Nexus to deploy your packages
-    * You can use own your development environment
+    * Use own your development environment
 * Sys admins closer to developers
     * Developers can quickly and easily jump into infrastructure code because SCD4J uses a very familiar language and environment
 * No environment configuration required
