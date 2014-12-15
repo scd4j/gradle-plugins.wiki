@@ -6,7 +6,7 @@ Advantages of using SCD4J
 
 * Very specific purpose
     * In opposite to Puppet and Chef, SCD4J was designed with a very specific purpose: **small and medium enterprises** which opt to use **Java technologies**. 
-    * It is important to say that any company can use this automation tool. However, there are many shortcuts and simplifications that only makes sense for Java applications.
+    * It is important to say that any company can use this tool. However, it was created as the first citizen for the Java Web It infrastructure automation.
 * Very tiny learning curve for Java and Groovy Developers
     * SCD4J : uses groovy (don't know groovy, use Java)
     * Puppet: uses a very specific DSL or, since version 2.6, ruby
