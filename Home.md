@@ -25,8 +25,8 @@ Advantages of using SCD4J
     * No need to install a coordinator server and to perform complex configuration on it
     * No need to install agents on clients
 * Very simple IT Configuration Structure
-    * SCD4J : uses Hooks with helper functions
-    * Puppet: uses a DSL similar to JSON, but with conditional operators and object-oriented class structure.
-    * Chef  : uses recipes, knife, etc. WTF?!?!
+    * SCD4J : uses hooks and helper functions
+    * Puppet: uses a DSL similar to JSON, but with conditional operators and object-oriented class structure
+    * Chef  : uses recipes, knife, functions ... WTF?!?! ;-)
 
 It is important to say that if you already using Puppet or Chef and you are happy with that, keep using them. Both are amazing tools. On the other hand, if you think they are too generic or complex for your need, give SCD4J a try.
