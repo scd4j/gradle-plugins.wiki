@@ -1,6 +1,6 @@
 ### SCD4J stands for Simple Continuous Delivery for Java and Groovy Developer.
 
-In short, SCD4J is an automation platform for configuring and installing your Web IT infrastructure. With just one command you can install clusters and deploy applications. Note taht SCD4J is not another option for [Puppet](http://puppetlabs.com/) or [Chef](https://www.chef.io/). It is, actually, a **SIMPLER** option than those tools. 
+In short, SCD4J is an automation platform for configuring and installing your Web IT infrastructure. With just one command you can install clusters and deploy applications. Note that SCD4J is not another option for [Puppet](http://puppetlabs.com/) or [Chef](https://www.chef.io/). It is, actually, a **SIMPLER** option than those tools. 
 
 Advantages of using SCD4J
 
