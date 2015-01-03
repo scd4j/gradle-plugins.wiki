@@ -29,4 +29,4 @@ Advantages of using SCD4J
     * Puppet: uses a DSL similar to JSON, but with conditional operators and object-oriented class structure
     * Chef  : uses recipes, knife, functions ... WTF?!?! ;-)
 
-It is important to say that if you already using Puppet or Chef and you are happy with that, keep using them. Both are amazing tools. On the other hand, if you think they are too generic or complex for your need, give SCD4J a try.
+It is important to say that if you are already using Puppet or Chef and you are happy with that, keep using them. Both are amazing tools. On the other hand, if you think they are too generic or complex for your need, give SCD4J a try.
