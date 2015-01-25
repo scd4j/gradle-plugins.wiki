@@ -5,13 +5,13 @@ In short, SCD4J is an automation platform for configuring and installing your We
 Advantages of using SCD4J
 
 * Very specific purpose
-    * In opposite to Puppet and Chef, SCD4J was designed with a very specific purpose: **small and medium enterprises** which opt to use **Java technologies**. 
-    * It is important to say that any company can use this tool. However, it was created as the first citizen for the Java Web It infrastructure automation.
+    * In the opposite to Puppet and Chef, SCD4J was designed with a very specific purpose: **small and medium enterprises** which opt to use **Java technologies**. 
+    * It is important to say that any company can use this tool. However, it was created as the first class citizen for the Java Web It infrastructure automation.
 * Very tiny learning curve for Java and Groovy Developers
     * SCD4J : uses groovy (don't know groovy, use Java)
     * Puppet: uses a very specific DSL or, since version 2.6, ruby
     * Chef  : uses a subset of ruby
-* SCD4J uses well know solutions
+* SCD4J uses well known solutions
     * For configuring: gradle
     * For coding: groovy
     * For templating: groovy templates, apache velocity, mustache or handlebars
