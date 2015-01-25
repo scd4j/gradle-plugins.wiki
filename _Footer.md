@@ -1,1 +1,1 @@
-Thanks for the interest of making the softare delivery somewhat more professional.
+Thanks for the interest of making the software delivery somewhat more professional.
